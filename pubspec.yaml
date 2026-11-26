@@ -1,0 +1,31 @@
+name: uthmovil
+description: Guia universitaria UTH con croquis, directorio y ubicacion GPS verificada.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.6.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^8.3.2
+  latlong2: ^0.9.1
+  geolocator: ^14.1.2
+  flutter_compass: ^0.8.1
+  shared_preferences: ^2.5.3
+  http: ^1.6.0
+  permission_handler: ^13.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/buildings.json
+    - assets/images/logo_icon.png
+    - assets/images/logo_full.png
+    - assets/images/logo_full_dark.png

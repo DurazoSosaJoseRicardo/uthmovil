@@ -1,0 +1,583 @@
+[
+  {
+    "id": 1,
+    "code": "A",
+    "name": "Rectoría",
+    "category": "Administrativo",
+    "services": [
+      "Rectoría",
+      "Dirección de Administración y Finanzas",
+      "Dirección de Planeación y Evaluación",
+      "Subdirección de Servicios Escolares",
+      "Órgano Interno de Control"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Rectoría. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "A",
+      "Rectoría",
+      "Dirección de Administración y Finanzas",
+      "Dirección de Planeación y Evaluación",
+      "Subdirección de Servicios Escolares",
+      "Órgano Interno de Control",
+      "edificio A"
+    ],
+    "image_x": 72.9,
+    "image_y": 30.48
+  },
+  {
+    "id": 2,
+    "code": "B",
+    "name": "Secretaría de Vinculación",
+    "category": "Administrativo",
+    "services": [
+      "Secretaría de Vinculación",
+      "Subdirección de Vinculación",
+      "Dirección de Extensión Universitaria",
+      "Subdirección de Difusión y Divulgación Universitaria"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Secretaría de Vinculación. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "B",
+      "Secretaría de Vinculación",
+      "Subdirección de Vinculación",
+      "Dirección de Extensión Universitaria",
+      "Subdirección de Difusión y Divulgación Universitaria",
+      "edificio B"
+    ],
+    "image_x": 74.31,
+    "image_y": 46.3
+  },
+  {
+    "id": 3,
+    "code": "C",
+    "name": "Secretaría Académica",
+    "category": "Administrativo",
+    "services": [
+      "Secretaría Académica",
+      "Servicios Bibliotecarios"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Secretaría Académica. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "C",
+      "Secretaría Académica",
+      "Servicios Bibliotecarios",
+      "edificio C"
+    ],
+    "image_x": 36.73,
+    "image_y": 34.19
+  },
+  {
+    "id": 4,
+    "code": "R",
+    "name": "Bodega y Servicios Materiales",
+    "category": "Administrativo",
+    "services": [
+      "Bodega",
+      "Servicios Materiales"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Bodega y Servicios Materiales. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "R",
+      "Bodega y Servicios Materiales",
+      "Bodega",
+      "Servicios Materiales",
+      "edificio R"
+    ],
+    "image_x": 81.71,
+    "image_y": 64.07
+  },
+  {
+    "id": 5,
+    "code": "S",
+    "name": "Centro de Innovación de Energías Renovables",
+    "category": "Administrativo",
+    "services": [
+      "Centro de Innovación de Energías Renovables (CIER)"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Centro de Innovación de Energías Renovables. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "S",
+      "Centro de Innovación de Energías Renovables",
+      "Centro de Innovación de Energías Renovables (CIER)",
+      "edificio S"
+    ],
+    "image_x": 25.42,
+    "image_y": 37.9
+  },
+  {
+    "id": 6,
+    "code": "E",
+    "name": "Tecnologías de la Información",
+    "category": "Docencia",
+    "services": [
+      "Dirección de Sistemas de Información y Comunicación",
+      "Oficinas SPAUTES"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Tecnologías de la Información. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "E",
+      "Tecnologías de la Información",
+      "Dirección de Sistemas de Información y Comunicación",
+      "Oficinas SPAUTES",
+      "edificio E"
+    ],
+    "image_x": 29.42,
+    "image_y": 55.08
+  },
+  {
+    "id": 7,
+    "code": "F",
+    "name": "Mantenimiento Industrial",
+    "category": "Docencia",
+    "services": [
+      "Mantenimiento Industrial",
+      "Energías Renovables"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Mantenimiento Industrial. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "F",
+      "Mantenimiento Industrial",
+      "Energías Renovables",
+      "edificio F"
+    ],
+    "image_x": 55.36,
+    "image_y": 30.68
+  },
+  {
+    "id": 8,
+    "code": "G",
+    "name": "Gestión de Proyectos",
+    "category": "Docencia",
+    "services": [
+      "Gestión de Proyectos",
+      "Desarrollo e Innovación Empresarial"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Gestión de Proyectos. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "G",
+      "Gestión de Proyectos",
+      "Desarrollo e Innovación Empresarial",
+      "edificio G"
+    ],
+    "image_x": 42.3,
+    "image_y": 27.16
+  },
+  {
+    "id": 9,
+    "code": "K",
+    "name": "Sistemas Productivos",
+    "category": "Docencia",
+    "services": [
+      "Sistemas Productivos",
+      "Minería"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Sistemas Productivos. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "K",
+      "Sistemas Productivos",
+      "Minería",
+      "edificio K"
+    ],
+    "image_x": 6.47,
+    "image_y": 57.43
+  },
+  {
+    "id": 10,
+    "code": "L",
+    "name": "Protección Civil y Gastronomía",
+    "category": "Docencia",
+    "services": [
+      "Protección Civil y Emergencias",
+      "Gastronomía"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Protección Civil y Gastronomía. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "L",
+      "Protección Civil y Gastronomía",
+      "Protección Civil y Emergencias",
+      "Gastronomía",
+      "edificio L"
+    ],
+    "image_x": 33.24,
+    "image_y": 29.7
+  },
+  {
+    "id": 11,
+    "code": "T",
+    "name": "Edificio T",
+    "category": "Docencia",
+    "services": [
+      "Por asignar"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Edificio T. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "T",
+      "Edificio T",
+      "Por asignar",
+      "edificio T"
+    ],
+    "image_x": 28.83,
+    "image_y": 38.29
+  },
+  {
+    "id": 12,
+    "code": "U",
+    "name": "Metal Mecánica",
+    "category": "Docencia",
+    "services": [
+      "Metal Mecánica",
+      "Manufactura Aeronáutica",
+      "Mecatrónica"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Metal Mecánica. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "U",
+      "Metal Mecánica",
+      "Manufactura Aeronáutica",
+      "Mecatrónica",
+      "edificio U"
+    ],
+    "image_x": 40.06,
+    "image_y": 22.28
+  },
+  {
+    "id": 13,
+    "code": "D",
+    "name": "Laboratorio de Mecánica",
+    "category": "Talleres y laboratorios",
+    "services": [
+      "Laboratorio de Mecánica"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Laboratorio de Mecánica. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "D",
+      "Laboratorio de Mecánica",
+      "edificio D"
+    ],
+    "image_x": 50.28,
+    "image_y": 69.34
+  },
+  {
+    "id": 14,
+    "code": "J",
+    "name": "Laboratorio de Mecatrónica",
+    "category": "Talleres y laboratorios",
+    "services": [
+      "Laboratorio de Mecatrónica"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Laboratorio de Mecatrónica. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "J",
+      "Laboratorio de Mecatrónica",
+      "edificio J"
+    ],
+    "image_x": 17.53,
+    "image_y": 57.62
+  },
+  {
+    "id": 15,
+    "code": "P",
+    "name": "Edificio de Laboratorios P",
+    "category": "Talleres y laboratorios",
+    "services": [
+      "Cocina",
+      "Laboratorio de Informática",
+      "EduLab",
+      "Laboratorio de Idiomas",
+      "Servicios de Mantenimiento"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Edificio de Laboratorios P. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "P",
+      "Edificio de Laboratorios P",
+      "Cocina",
+      "Laboratorio de Informática",
+      "EduLab",
+      "Laboratorio de Idiomas",
+      "Servicios de Mantenimiento",
+      "edificio P"
+    ],
+    "image_x": 88.2,
+    "image_y": 48.25
+  },
+  {
+    "id": 16,
+    "code": "Q",
+    "name": "Laboratorios Q",
+    "category": "Talleres y laboratorios",
+    "services": [
+      "Laboratorio de Artes Gráficas",
+      "Laboratorio de Mantenimiento"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Laboratorios Q. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "Q",
+      "Laboratorios Q",
+      "Laboratorio de Artes Gráficas",
+      "Laboratorio de Mantenimiento",
+      "edificio Q"
+    ],
+    "image_x": 64.59,
+    "image_y": 29.5
+  },
+  {
+    "id": 17,
+    "code": "M",
+    "name": "Comedor",
+    "category": "Recreación y deporte",
+    "services": [
+      "Comedor"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Comedor. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "M",
+      "Comedor",
+      "edificio M"
+    ],
+    "image_x": 39.14,
+    "image_y": 40.63
+  },
+  {
+    "id": 18,
+    "code": "H",
+    "name": "Gimnasio",
+    "category": "Recreación y deporte",
+    "services": [
+      "Gimnasio"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Gimnasio. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "H",
+      "Gimnasio",
+      "edificio H"
+    ],
+    "image_x": 84.96,
+    "image_y": 32.82
+  },
+  {
+    "id": 19,
+    "code": "1",
+    "name": "Cancha de Basquetbol",
+    "category": "Recreación y deporte",
+    "services": [
+      "Cancha de Basquetbol"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Cancha de Basquetbol. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "1",
+      "Cancha de Basquetbol",
+      "edificio 1"
+    ],
+    "image_x": 30.58,
+    "image_y": 47.27
+  },
+  {
+    "id": 20,
+    "code": "2",
+    "name": "Cancha de Fútbol Rápido",
+    "category": "Recreación y deporte",
+    "services": [
+      "Cancha de Fútbol Rápido"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Cancha de Fútbol Rápido. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "2",
+      "Cancha de Fútbol Rápido",
+      "edificio 2"
+    ],
+    "image_x": 84.29,
+    "image_y": 42.0
+  },
+  {
+    "id": 21,
+    "code": "3",
+    "name": "Campo de Béisbol",
+    "category": "Recreación y deporte",
+    "services": [
+      "Campo de Béisbol"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Campo de Béisbol. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "3",
+      "Campo de Béisbol",
+      "edificio 3"
+    ],
+    "image_x": 93.85,
+    "image_y": 41.42
+  },
+  {
+    "id": 22,
+    "code": "4",
+    "name": "Cancha de Fútbol y Atletismo",
+    "category": "Recreación y deporte",
+    "services": [
+      "Cancha de Fútbol",
+      "Pista de Atletismo"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Cancha de Fútbol y Atletismo. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "4",
+      "Cancha de Fútbol y Atletismo",
+      "Cancha de Fútbol",
+      "Pista de Atletismo",
+      "edificio 4"
+    ],
+    "image_x": 70.32,
+    "image_y": 26.96
+  },
+  {
+    "id": 23,
+    "code": "5",
+    "name": "Plaza Conmemorativa",
+    "category": "Recreación y deporte",
+    "services": [
+      "Plaza Conmemorativa"
+    ],
+    "hours": "Por confirmar",
+    "latitude": null,
+    "longitude": null,
+    "gps_points": [],
+    "photos": [],
+    "is_active": true,
+    "description": "Plaza Conmemorativa. Dependencias y servicios según el mapa de instalaciones proporcionado.",
+    "keywords": [
+      "5",
+      "Plaza Conmemorativa",
+      "edificio 5"
+    ],
+    "image_x": 48.62,
+    "image_y": 40.24
+  }
+]
