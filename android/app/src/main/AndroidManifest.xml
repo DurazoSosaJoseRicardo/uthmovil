@@ -30,7 +30,7 @@
     <uses-feature android:name="android.hardware.wifi" android:required="false" />
 
     <application
-        android:label="uthmovil"
+        android:label="UTH Móvil"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

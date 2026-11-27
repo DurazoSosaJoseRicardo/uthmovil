@@ -9,7 +9,7 @@ Future<void> main() async {
   runApp(ValueListenableBuilder<bool>(
     valueListenable: UTTheme.dark,
     builder: (context, dark, _) => MaterialApp(
-      title: 'UTHMóvil',
+      title: 'UTH Móvil',
       theme: uthTheme(dark),
       themeAnimationDuration: const Duration(milliseconds: 220),
       debugShowCheckedModeBanner: false,
