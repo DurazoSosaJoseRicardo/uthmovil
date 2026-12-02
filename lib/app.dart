@@ -1145,7 +1145,7 @@ class _UTHAppState extends State<UTHApp> with WidgetsBindingObserver {
       ClipRRect(
           borderRadius: BorderRadius.circular(20),
           child: SizedBox(
-              height: 440,
+              height: 280,
               child: Stack(children: [
                 FlutterMap(
                   mapController: mapController,
@@ -1606,7 +1606,7 @@ class _UTHAppState extends State<UTHApp> with WidgetsBindingObserver {
         Surface(
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
             child: Column(children: [
-              _aboutRow(Icons.info_outline_rounded, 'Versión', '1.0.0'),
+              _aboutRow(Icons.info_outline_rounded, 'Versión', '1.0.2'),
               const Divider(),
               _aboutRow(Icons.apartment_rounded, 'Lugares en el catálogo',
                   '${catalog.buildings.length}'),

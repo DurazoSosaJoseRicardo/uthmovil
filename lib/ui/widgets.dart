@@ -139,26 +139,52 @@ class Surface extends StatelessWidget {
   }
 }
 
-class Note extends StatelessWidget {
+class Note extends StatefulWidget {
   const Note(this.text, {super.key, this.warning = false});
   final String text;
   final bool warning;
   @override
+  State<Note> createState() => _NoteState();
+}
+
+class _NoteState extends State<Note> {
+  bool _visible = true;
+
+  @override
+  void didUpdateWidget(covariant Note oldWidget) {
+    super.didUpdateWidget(oldWidget);
+    if (oldWidget.text != widget.text || oldWidget.warning != widget.warning) {
+      _visible = true;
+    }
+  }
+
+  @override
   Widget build(BuildContext context) {
+    if (!_visible) return const SizedBox.shrink();
     final dark = UTTheme.watch(context);
     return Container(
       padding: const EdgeInsets.fromLTRB(12, 11, 14, 11),
       decoration: BoxDecoration(
-        color: warning ? UTColors.warnBg : UTColors.pale,
+        color: widget.warning ? UTColors.warnBg : UTColors.pale,
         borderRadius: BorderRadius.circular(14),
       ),
       child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
-        Icon(warning ? Icons.info_outline_rounded : Icons.verified_outlined, size: 18,
-            color: warning ? (dark ? const Color(0xFFE0A24E) : const Color(0xFFB27222))
+        Icon(widget.warning ? Icons.info_outline_rounded : Icons.verified_outlined, size: 18,
+            color: widget.warning ? (dark ? const Color(0xFFE0A24E) : const Color(0xFFB27222))
                 : dark ? UTColors.brand : UTColors.green),
         const SizedBox(width: 10),
-        Expanded(child: Text(text, style: TextStyle(fontSize: 12.5, height: 1.45,
-            color: warning ? UTColors.warnFg : UTColors.dark))),
+        Expanded(child: Text(widget.text, style: TextStyle(fontSize: 12.5, height: 1.45,
+            color: widget.warning ? UTColors.warnFg : UTColors.dark))),
+        const SizedBox(width: 8),
+        IconButton(
+          tooltip: 'Cerrar aviso',
+          padding: EdgeInsets.zero,
+          constraints: const BoxConstraints(minWidth: 32, minHeight: 32),
+          visualDensity: VisualDensity.compact,
+          icon: Icon(Icons.close_rounded, size: 18,
+              color: widget.warning ? UTColors.warnFg : UTColors.dark),
+          onPressed: () => setState(() => _visible = false),
+        ),
       ]),
     );
   }
@@ -874,3 +900,4 @@ class _ScopePainter extends CustomPainter {
   bool shouldRepaint(_ScopePainter o) => o.active != active || o.blips != blips ||
       o.range != range || o.reveal != reveal || o.still != still;
 }
+
